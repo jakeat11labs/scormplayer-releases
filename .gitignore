@@ -1,0 +1,5 @@
+# Only distribution metadata belongs in Git. Attach signed builds to GitHub Releases.
+*
+!/.gitignore
+!/README.md
+!/appcast.xml
