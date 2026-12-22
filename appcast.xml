@@ -3,13 +3,13 @@
     <channel>
         <title>SCORM Player</title>
         <item>
-            <title>1.0.3</title>
-            <pubDate>Tue, 15 Dec 2026 10:02:12 -0600</pubDate>
-            <sparkle:version>1797350360</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <title>1.0.4</title>
+            <pubDate>Tue, 22 Dec 2026 09:25:18 -0600</pubDate>
+            <sparkle:version>1797952932</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://elevenacademytools.vercel.app/releases/scormplayer-macos/1.0.3/SCORM-Player-1.0.3.zip" length="115367777" type="application/octet-stream" sparkle:edSignature="kLnlFfb+sfI1JKAp692mPYmqY8lOIceqSKTBchauK/YdDSrXn2rqZphdDnvRDxf0AKzqAjrej1OFdDuutOBxAw=="/>
+            <enclosure url="https://github.com/jakeat11labs/scormplayer-releases/releases/download/v1.0.4/SCORM-Player-1.0.4.zip" length="115381701" type="application/octet-stream" sparkle:edSignature="V1gYEm5d2DqNNVfsvH33uYsC+4wJwmeO16QOAuMshr8UwUatgXjtnjd3pBQew3g9vxfczjA5EX+6DWmf+ezuAA=="/>
         </item>
     </channel>
 </rss>
